@@ -1,0 +1,20 @@
+{
+  "name": "opentsne",
+  "package": "openTSNE",
+  "version": "1.0.0",
+  "title": "مكتبة opentsne — مكتبة openTSNE للغة APL للغة APL",
+  "description": "مكتبة openTSNE للغة APL. كلمات عربية للغة APL تلف حزمة openTSNE.",
+  "entry": "opentsne_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openTSNE"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opentsne"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opentsne"
+}
